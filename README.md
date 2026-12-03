@@ -1,7 +1,7 @@
 # Bilabonnement.dk – Microservice Architecture
 
 ## Project Overview
-This repository contains a **fictional case project** developed by Team Runddelens Ridere, as part of the 3rd semester IT Architecture course, based on **Bilabonnement.dk**.
+This repository contains a **fictional case project** developed by Team RR, as part of the 3rd semester IT Architecture course, based on **Bilabonnement.dk**.
 
 The project translates **business processes (BPMN TO-BE)** and a **domain model** into a concrete **microservice-based system architecture** implemented as an MVP with test data.
 
