@@ -106,5 +106,3 @@ To stop the system:
 ```bash
 docker compose down
 ```
-
-Thank you for trying our system ❤️
